@@ -20,6 +20,26 @@ Rejected.
 - **Server:** Node.js, Express, Mongoose, MongoDB, dotenv, cors
 - **Testing:** Jest and Supertest with a separate MongoDB test database
 
+## Application Architecture
+
+The React client communicates with the Express API using Axios. The server
+validates requests, calls controller functions, and uses Mongoose models to
+read and write MongoDB documents.
+
+```text
+ApplicationForm
+  -> useApplications hook
+  -> services/api.js (Axios)
+  -> Express route and validation middleware
+  -> application controller
+  -> Mongoose Application model
+  -> MongoDB
+  <- JSON response updates React state and the screen
+```
+
+The dashboard loads status counts from `/api/applications/stats` and recent
+applications from `/api/applications`.
+
 ## Folder Structure
 
 ```text
@@ -122,6 +142,39 @@ deletion, and status statistics.
    the list.
 4. Select **Edit** on a row to update its details. Select **Delete** and confirm
    to remove an application.
+
+## Demo
+
+**Short demo video (1–2 minutes):** [Add demo video link here](ADD_DEMO_VIDEO_URL_HERE)
+
+Add screenshots to `docs/screenshots/` using these filenames:
+
+![Dashboard screenshot placeholder](docs/screenshots/dashboard.png)
+
+![Add form validation screenshot placeholder](docs/screenshots/add-form-validation.png)
+
+![Search and filter screenshot placeholder](docs/screenshots/search-and-filter.png)
+
+![Edit flow screenshot placeholder](docs/screenshots/edit-flow.png)
+
+![MongoDB Atlas saved data screenshot placeholder](docs/screenshots/mongodb-atlas-saved-data.png)
+
+## AI Development Experience
+
+I used Code0 (Code-Zero) as an AI development assistant to explain the codebase,
+review implementation choices, and help with focused development tasks. I
+reviewed the suggested changes and used builds or tests to verify code changes.
+
+Specific tasks where I used Code0:
+
+- Explained the MERN project structure and traced a form submission through
+  Axios, Express, Mongoose, and MongoDB back to the React screen.
+- Reviewed the application statistics endpoint, its route ordering, and the
+  expected counts for all five statuses.
+- Reviewed the API test coverage and added Supertest coverage for application
+  creation, validation, IDs, updates, deletion, and statistics.
+- Refactored the client application screen into a page, reusable components,
+  and the `useApplications` hook.
 
 ## Known Limitations
 
