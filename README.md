@@ -147,17 +147,27 @@ deletion, and status statistics.
 
 **Short demo video (1–2 minutes):** [Add demo video link here](ADD_DEMO_VIDEO_URL_HERE)
 
-Add screenshots to `docs/screenshots/` using these filenames:
+### Dashboard
 
-![Dashboard screenshot placeholder](docs/screenshots/dashboard.png)
+![JobTracker dashboard with demo applications and status totals](docs/screenshots/dashboard.png)
 
-![Add form validation screenshot placeholder](docs/screenshots/add-form-validation.png)
+### Add form validation
 
-![Search and filter screenshot placeholder](docs/screenshots/search-and-filter.png)
+![Application form displaying required-field validation errors](docs/screenshots/add-form-validation.png)
 
-![Edit flow screenshot placeholder](docs/screenshots/edit-flow.png)
+### Search and filter
 
-![MongoDB Atlas saved data screenshot placeholder](docs/screenshots/mongodb-atlas-saved-data.png)
+![Applications filtered by the search term Stripe and Applied status](docs/screenshots/search-and-filter.png)
+
+### Edit flow
+
+![Edit application form populated with a saved application](docs/screenshots/edit-flow.png)
+
+### MongoDB Atlas saved data
+
+Not captured yet: the current demo uses a local MongoDB database rather than
+Atlas. Add `docs/screenshots/mongodb-atlas-saved-data.png` after loading the
+demo data into an Atlas database.
 
 ## AI Development Experience
 
