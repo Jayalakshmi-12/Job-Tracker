@@ -169,14 +169,15 @@ reviewed the suggested changes and used builds or tests to verify code changes.
 
 Specific tasks where I used Code0:
 
-- Explained the MERN project structure and traced a form submission through
-  Axios, Express, Mongoose, and MongoDB back to the React screen.
-- Reviewed the application statistics endpoint, its route ordering, and the
-  expected counts for all five statuses.
-- Reviewed the API test coverage and added Supertest coverage for application
-  creation, validation, IDs, updates, deletion, and statistics.
-- Refactored the client application screen into a page, reusable components,
-  and the `useApplications` hook.
+1. Traced a form submission through the Axios service, Express route and
+   controller, Mongoose model, and MongoDB, then explained how the response
+   updates the React screen.
+2. Reviewed the `/api/applications/stats` endpoint, including route ordering
+   before `/:id`, and checked counts for all five statuses.
+3. Added and verified Jest/Supertest API tests for valid and invalid creation,
+   malformed and missing IDs, status-update persistence, deletion, and stats.
+4. Refactored the client screen into `ApplicationsPage`, reusable components,
+   and the `useApplications` hook.
 
 ## Known Limitations
 
