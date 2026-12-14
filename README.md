@@ -143,9 +143,7 @@ deletion, and status statistics.
 4. Select **Edit** on a row to update its details. Select **Delete** and confirm
    to remove an application.
 
-## Demo
-
-**Short demo video (1–2 minutes):** [Add demo video link here](ADD_DEMO_VIDEO_URL_HERE)
+## Screenshots
 
 ### Dashboard
 
