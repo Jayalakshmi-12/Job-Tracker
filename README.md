@@ -163,12 +163,6 @@ deletion, and status statistics.
 
 ![Edit application form populated with a saved application](docs/screenshots/edit-flow.png)
 
-### MongoDB Atlas saved data
-
-Not captured yet: the current demo uses a local MongoDB database rather than
-Atlas. Add `docs/screenshots/mongodb-atlas-saved-data.png` after loading the
-demo data into an Atlas database.
-
 ## AI Development Experience
 
 I used Code0 (Code-Zero) as an AI development assistant to explain the codebase,
